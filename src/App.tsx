@@ -1,12 +1,7 @@
 import { FormEvent, useEffect, useState } from "react";
 
 import { AppInfo, appInfo, greet } from "./api";
-
-export const PROJECT = {
-  name: "desktop-tauri-app",
-  description: "",
-  docsUrl: "https://github.com/actionplatform-playground/desktop-tauri-app#readme",
-};
+import PROJECT from "./project.json";
 
 export function App() {
   const [info, setInfo] = useState<AppInfo | null>(null);
