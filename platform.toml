@@ -1,0 +1,18 @@
+[project]
+name = "desktop-tauri-app"
+type = "desktop"
+stack = "tauri"
+template = "app"
+ci = "github"
+language = "node"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/desktop-tauri-app"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
